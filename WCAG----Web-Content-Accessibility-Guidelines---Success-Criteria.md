@@ -4,3 +4,4 @@
  (adding functionality like example removing box elements on pressing "R" on the keyboard. This is achieved through JavaScript
 3. WCAG 2.4.3: Focus Order
 4. WACG 2.1.2: No Keyboard Trap - Level A criterion  (focus can be move away from a component using the keyboard)
+5. WCAG 2.4.1: Bypass Blocks (Skip to main content)
