@@ -8,3 +8,4 @@
 5. WCAG 2.4.1: Bypass Blocks - Level A criterion (Skip repeated content block to main content)
 
 ## Forms
+1. WCAG 3.3.2: Labels or Instructions - Level A criterion. All user inputs should have labels. Programmatically link labels to form controls
