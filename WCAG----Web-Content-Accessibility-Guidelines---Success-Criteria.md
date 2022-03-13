@@ -1,0 +1,4 @@
+**WCAG Success Criteria**
+1. WCAG 2.1.1: Keyboard  -  Level A criterion
+2. WCAG 2.1.4: Character Key Shortcuts -  Level A criterion
+ (adding functionality like example removing box elements on pressing "R" on the keyboard. This is achieved through JavaScript
