@@ -1,0 +1,1 @@
+Sometimes users may get trapped in adding a row functionality not having an option to exit 
