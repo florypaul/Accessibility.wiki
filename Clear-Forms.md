@@ -17,13 +17,39 @@ Example of Search
 _here search label is not required as button is also having Search text_
 
 ## Aria Labelledby
-Another way of using label in our search example above is to use aria-labelledby 
+Another way of using label in our search example above is to use aria-labelledby  instead of aria-label
+
+aria-labelledby will associate to the button name Search
 
 `<input id="txtSearch" aria-labelledby="btnSearch" type="text" />`
 `<button id="btnSearch">Search</button>`
 
 
+## Label Placement
 
+1. Labels are left aligned and input boxes to the right 
+2. Labels on top of the input boxes
 
+## Input types
+Using the correct input type will let the user know what type of input is required
 
+## Disabled and Read-only Fields
+WCAG has the below rule to define disabled and readonly input fields
+
+`<input type="text" disabled/>`
+`<input type="text" readonly/>`
+
+### Disabled fields                              
+* Does not receive keyboard focus 
+* Value is not submitted to server
+*  Greyed out appearance
+* Can't click into field
+* Can't edit the value
+
+### Readonly
+* Receives keyboard focus
+* Value is submitted to server
+*  Greyed out appearance
+* Can't click into field
+* Can't edit the value
 
