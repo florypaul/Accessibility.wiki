@@ -9,3 +9,5 @@
 
 ## Forms
 1. WCAG 3.3.2: Labels or Instructions - Level A criterion. All user inputs should have labels. Programmatically link labels to form controls
+2. WCAG 1.3.5: Identify Input purpose (recent addition - part of WCAG 2.1) - Level AA criterion
+*purpose of field must be programmatically clear, if it's a recognized type
