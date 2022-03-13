@@ -11,6 +11,7 @@ Certain page content like the navigation items are not required to be read throu
 2. Adding Skip to main content link
 
   (1) In the very beginning of the page element add Skip link
+
 `<a class="skip-link" href="#main-content" >Skip to main content</a>`
 
   (2) In the main content
