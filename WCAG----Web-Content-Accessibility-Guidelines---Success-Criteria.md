@@ -12,3 +12,6 @@
 2. WCAG 1.3.5: Identify Input purpose (recent addition - part of WCAG 2.1) - Level AA criterion
 *purpose of field must be programmatically clear, if it's a recognized type
 3. WCAG 1.1.1 Non-text Content - example CAPTCHA control
+
+## Form validation Error messages
+1. WCAG 3.3.1 Error Identification - Level A criterion - Covers all form error messages
