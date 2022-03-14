@@ -15,3 +15,5 @@
 
 ## Form validation Error messages
 1. WCAG 3.3.1 Error Identification - Level A criterion - Covers all form error messages
+2. WCAG 4.1.3: Status Messages - Level AA criterion (recent addition of WCAG 2.1)
+Status messages, such as validations must be identified programmatically.
