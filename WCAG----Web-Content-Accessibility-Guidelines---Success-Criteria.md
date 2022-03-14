@@ -19,4 +19,8 @@
 Status messages, such as validations must be identified programmatically.
 3. WCAG 3.3.3 Error Suggestion - Level AA criterion 
 This suggests that the error should not just be pointed out but suggest how to correct the issue. Applies only if possible but not to compromise with security issues.
-
+4. WCAG 3.3.4 - Error Prevention - Level AA criterion 
+* Applies only to Forms that cause
+1. Legal commitment
+2. Financial transaction
+3. Modify / delete significant data
