@@ -50,9 +50,26 @@ This suggests that the error should not just be pointed out but suggest how to c
             `<nav aria-label="page"> (in aside)`
             `<nav aria-label="site quick links"> (in footer)`
 
-7. Heading tags - provides Table of contents for your page - h1 through h6 tags - level 1.3 .1 - Info and Relationships again and as part of meeting Level A 2.4 .6 -Headings and Labels.
+7. Heading tags - provides Table of contents for your page - h1 through h6 tags -Level A 1.3 .1 - Info and Relationships again and as part of meeting Level A 2.4 .6 -Headings and Labels.
     * h1 tag is mandatory tag  
         - content of the `<title>` should match the h1 tag 
         - h1 should be the first tag in your `<main>` section
     * headings should be in order -  h1,then h2 then h3 like sections and sub sections
+8. Using right List - Level A 1.3.1 Info and Relationships - Logical structure - turn off css and check 
+` * <ol>  - displaying numbers - steps `
+ `* <ul> `
+ `* <dl><dt> lists (example of dl dt list - FAQ page)`
+
+9. Navigations - putting nav links in ul tag - Level A 1.3.1 Info and Relationships
+10. Images - screen readers can't read content of images 
+   * For words on page - use texts instead of images 
+11. Consistent navigation Level AA 3.2.3 - if header nav is to appear on all the pages in a website then keep it's place/order consistent
+12.  Level AA - 2.4.5 Allow user to access content from anywhere on the website 
+    - example search input box with role="search", input type="search"
+    - using sitemaps page 
+13. Link purpose - Level A 2.4.4 
+    * Links should be descriptive example `<a> here </a> `` <a>read more </a> `is not informative 
+    * Add informative text and then use visually hidden text or bootstrap sr-only css class to hide text
+14. WCAG 2.4.1: Bypass Blocks - Level A criterion - skip link - this should be first element in the header section
+
 
