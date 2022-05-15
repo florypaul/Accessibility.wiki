@@ -1,4 +1,4 @@
-# **WCAG Success Criteria**
+# **WCAG Success Criteria** - https://www.w3.org/WAI/WCAG21/quickref/?showtechniques=311%2C413%2C242#page-titled
 ## Keyboard 
 1. WCAG 2.1.1: Keyboard  -  Level A criterion - All functionality is operable by the keyboard alone
 2. WCAG 2.1.4: Character Key Shortcuts -  Level A criterion
@@ -24,3 +24,19 @@ This suggests that the error should not just be pointed out but suggest how to c
 1. Legal commitment
 2. Financial transaction
 3. Modify / delete significant data
+
+## HTML guidelines
+1. `<!doctype html>`  - Level A 4.1 .1 - for Parsing
+2.  `<html lang="en">` - Language of page - Level A 3.1.1  ( ISO 639-1 Language codes - https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) 
+3. Meta tags `<meta charset="character_set"> `  and `<meta http-equiv="X-UA-Compatible" content="IE=edge"> ` (Depending upon what Microsoft browsers you support you may not need to continue using the X-UA-Compatible tag. If you need to support IE9 or IE8, then I would recommend using the tag. If you only support the latest browsers (IE11 and/or Edge) then I would consider dropping this tag altogether. Ref- https://stackoverflow.com/questions/6771258/what-does-meta-http-equiv-x-ua-compatible-content-ie-edge-do )
+4. <title> - Level A 2.4.2 - Page Title
+* provide descriptive title
+* unique title for each and every page - great for SEO as well
+5. Setting viewport for responsive designing tags - Level AA 1.4.4 - Resize text
+`<meta name="viewport" content="width=device-width, initial-scale=1.0 maximum-scale=1 user-scalable=1">` **Never give this way**
+
+    *  **_Recommended way is_** `<meta name="viewport" content="width=device-width, initial-scale=1.0 shrink-to-fit=no">`
+    * Using CSS relative units - either rem or em (help user is able to increase text
+    * Text resize up to 200% should be allowed
+6. 
+
