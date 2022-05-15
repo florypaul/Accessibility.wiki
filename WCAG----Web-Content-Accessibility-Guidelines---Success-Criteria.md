@@ -53,4 +53,5 @@ This suggests that the error should not just be pointed out but suggest how to c
     * h1 tag is mandatory tag  
         - content of the `<title>` should match the h1 tag 
         - h1 should be the first tag in your `<main>` section
-    * headings should be in order
+    * headings should be in order -  h1,then h2 then h3 like sections and sub sections
+
