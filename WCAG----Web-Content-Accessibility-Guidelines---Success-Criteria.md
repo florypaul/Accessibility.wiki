@@ -43,12 +43,12 @@ This suggests that the error should not just be pointed out but suggest how to c
     * Text resize up to 200% should be allowed 1.4.1
 
 6. Use HTML5 elements - Chunking content sections using Landmarks - Level A 1.3.1 - Info and Relationships
- * ` <header> <nav> <main> <footer> <aside>` (users use special keyboard combinations to got to any of these sections directly)
- * (main can be used only once per page) 
- * if you are using one element more than once then distinguish using aria-label - 
-   example: `<nav aria-label="site"> (in header)`
-            `<nav aria-label="page"> (in aside)`
-            `<nav aria-label="site quick links"> (in footer)`
+*  * ` <header> <nav> <main> <footer> <aside>` (users use special keyboard combinations to got to any of these sections directly)
+*  * (main can be used only once per page) 
+*  * if you are using one element more than once then distinguish using aria-label - 
+*    example: `<nav aria-label="site"> (in header)`
+*             `<nav aria-label="page"> (in aside)`
+*             `<nav aria-label="site quick links"> (in footer)`
 
 7. Heading tags - provides Table of contents for your page - h1 through h6 tags -Level A 1.3 .1 - Info and Relationships again and as part of meeting Level A 2.4 .6 -Headings and Labels.
     * h1 tag is mandatory tag  
@@ -64,7 +64,7 @@ This suggests that the error should not just be pointed out but suggest how to c
 10. Images - screen readers can't read content of images 
    * For words on page - use texts instead of images 
 11. Consistent navigation Level AA 3.2.3 - if header nav is to appear on all the pages in a website then keep it's place/order consistent
-12.  Level AA - 2.4.5 Allow user to access content from anywhere on the website 
+12.  Multiple ways to reach website content - Level AA - 2.4.5 Allow user to access content from anywhere on the website 
     - example search input box with role="search", input type="search"
     - using sitemaps page 
 13. Link purpose - Level A 2.4.4 
