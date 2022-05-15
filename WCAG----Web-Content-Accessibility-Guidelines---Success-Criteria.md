@@ -1,4 +1,6 @@
-# **WCAG Success Criteria** - https://www.w3.org/WAI/WCAG21/quickref/?showtechniques=311%2C413%2C242#page-titled
+# **WCAG Success Criteria** -
+ https://www.w3.org/WAI/WCAG21/quickref/?showtechniques=311%2C413%2C242#page-titled
+
 ## Keyboard 
 1. WCAG 2.1.1: Keyboard  -  Level A criterion - All functionality is operable by the keyboard alone
 2. WCAG 2.1.4: Character Key Shortcuts -  Level A criterion
@@ -36,7 +38,19 @@ This suggests that the error should not just be pointed out but suggest how to c
 `<meta name="viewport" content="width=device-width, initial-scale=1.0 maximum-scale=1 user-scalable=1">` **Never give this way**
 
     *  **_Recommended way is_** `<meta name="viewport" content="width=device-width, initial-scale=1.0 shrink-to-fit=no">`
-    * Using CSS relative units - either rem or em (help user is able to increase text
-    * Text resize up to 200% should be allowed
-6. 
+    * Use CSS relative units - either rem or em (help user is able to increase text
+    * Text resize up to 200% should be allowed 1.4.1
 
+6. Use HTML5 elements - Chunking content sections using Landmarks - Level A 1.3.1 - Info and Relationships
+ * ` <header> <nav> <main> <footer> <aside>` (users use special keyboard combinations to got to any of these sections directly)
+ * (main can be used only once per page) 
+ * if you are using one element more than once then distinguish using aria-label - 
+   example: `<nav aria-label="site"> (in header)`
+            `<nav aria-label="page"> (in aside)`
+            `<nav aria-label="site quick links"> (in footer)`
+
+7. Heading tags - provides Table of contents for your page - h1 through h6 tags - level 1.3 .1 - Info and Relationships again and as part of meeting Level A 2.4 .6 -Headings and Labels.
+    * h1 tag is mandatory tag  
+        - content of the `<title>` should match the h1 tag 
+        - h1 should be the first tag in your `<main>` section
+    * headings should be in order
