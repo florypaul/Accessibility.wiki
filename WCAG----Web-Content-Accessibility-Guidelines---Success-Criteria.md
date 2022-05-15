@@ -71,5 +71,18 @@ This suggests that the error should not just be pointed out but suggest how to c
     * Links should be descriptive example `<a> here </a> `` <a>read more </a> `is not informative 
     * Add informative text and then use visually hidden text or bootstrap sr-only css class to hide text
 14. WCAG 2.4.1: Bypass Blocks - Level A criterion - skip link - this should be first element in the header section
+15. Using tables for logical structuring - Level A 1.3 .1 for Info and Relationships (screen readers provide shortcut keys to access tables)
+    Important elements of table structure:
+*         1. table `<caption> `tag - first child of a table
+*         2. grouping sections `<thead><tfoot><tbody>`  tfoot tag always goes before the body
+*         3. th tags for table headers
+*          4. Adding scope attributes like row, col, rowgroup, colgroup
+*          5. Adding scope="col" to table heading tags` <th scope="col">Products</th>`
+*          6. If the heading is in a row then use scope="row" <th scope="row">Basic web search</th>`
+*          7. Use scope=colgroup if you are merging 2 columns in a table eg. 
+               `<th id="basic" colspan="2" colgroup="2">Basic Items </th> <td headers="basic"></td> `
+*          8. adding table summary - deprecated in HTML5 - so use sr-only table description for screen reader users
+*          9. Avoid complex tables- avoid using spanned columns and rows
+16. Forms
 
 
