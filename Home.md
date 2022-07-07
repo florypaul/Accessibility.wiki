@@ -1,6 +1,16 @@
 Welcome to the Accessibility wiki!
 
-JAWS certification - https://www.freedomscientific.com/training/certification/
+## Certifications
+1. JAWS certification - https://www.freedomscientific.com/training/certification/
+1. DHS Trusted Tester Certification  - https://www.testpros.com/accessibility/dhs-trusted-tester-certification/
+1. Deque IOS Native mobile accessibility - https://accessibility.deque.com/introduction-to-ios-native-mobile-accessibility
+2. Accessibility for Designers Curriculum Package  - https://dequeuniversity.com/curriculum/packages/designers
+3. IAAP - https://www.accessibilityassociation.org/s/certification
+4. Microsoft Accessibility in Action 
+    - https://aka.ms/accessibilityfundamentals
+    - https://docs.microsoft.com/en-us/learn/paths/accessibility-fundamentals/
+
+
 
 Fiona Holder website  - https://myaccessible.website/
 
