@@ -1,5 +1,7 @@
 Welcome to the Accessibility wiki!
 
+JAWS certification - https://www.freedomscientific.com/training/certification/
+
 Fiona Holder website  - https://myaccessible.website/
 
 **Not an** accessible website example - https://ericaannemay.github.io/HTMLCSS-LandingPage/
