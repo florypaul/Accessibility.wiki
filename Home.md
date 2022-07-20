@@ -37,3 +37,23 @@ Professionals:
 
 W3C working group - https://www.w3.org/groups/
 https://www.w3.org/groups/wg/webapps
+
+-----------------------------------------------------------------------------
+# Additional Certifications
+
+1. [WCAG 2.1 / 2.2 Simplified With Examples](https://cognizant.udemy.com/course/web-content-accessibility-guidelines-wcag-21-simplified/)    
+2. Section 508 
+   - https://www.dhs.gov/508-training 
+   - https://www.dhs.gov/trusted-tester
+   - PDF - https://www.dhs.gov/sites/default/files/publications/DHS_Section_508_PDF_Document_Test_Process.pdf
+   - Office docs - https://www.section508.gov/create/
+   - Microsoft - https://support.microsoft.com/en-us/office/create-accessible-office-documents-868ecfcd-4f00-4224-b881-a65537a7c155
+   - https://support.microsoft.com/en-us/office/make-your-word-documents-accessible-to-people-with-disabilities-d9bf3683-87ac-47ea-b91a-78dcacb3c66d
+3. IBM 
+   - https://www.credly.com/org/ibm/badge/accessibility-advocate
+   - https://www.ibm.com/able/requirements/requirements/
+   - https://www.ibm.com/able/
+
+4. LinkedIn Learning 2 - WordPress Accessibility, Creating Accessible PDF's, Accessibility for Web Design 
+
+5. Microsoft - https://www.credly.com/org/microsoft-accessibility/badge/accessibility-in-action
